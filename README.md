@@ -33,9 +33,9 @@ Authentication: ❌ No auth required
 
 {
 
-  "username": "ashu",
+  "username": "sri",
   
-  "password": "hunter2"
+  "password": "1234"
   
 }
 
@@ -81,7 +81,7 @@ Authentication: ✅ Required
 
 {
 
-  "to": "priya",
+  "to": "srinath",
   
   "amt": 100
   
