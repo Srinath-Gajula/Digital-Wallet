@@ -15,7 +15,7 @@ def fund_account(payload: dict, current_user: User = Depends(get_current_user), 
 
     current_user.balance += amt
 
-    # ✅ Add a credit transaction
+    # Add a credit transaction
     txn = Transaction(
         user_id=current_user.id,
         kind="credit",
